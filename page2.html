@@ -1,134 +1,49 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="he" dir="rtl">
 <head>
-    <meta charset="UTF-8">
-    <title>Scrollable Cards Grid</title>
-    <link rel="stylesheet" href="styles.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ארוחת בוקר | Thaer Marzok Pâtisserie</title>
+<meta name="description" content="French toast, בורקס השף וכריכי קרואסון. מחירים ומרכיבים.">
+<meta name="theme-color" content="#8E1238">
+<meta property="og:title" content="ארוחת בוקר | Thaer Marzok Pâtisserie">
+<meta property="og:image" content="https://thaerpatisserie.github.io/SocialMedia/img/share.jpg">
+<link rel="icon" href="img/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700&family=Suez+One&display=swap">
+<link rel="stylesheet" href="styles.css">
 </head>
-<body>
-    <a href="index.html" class="back-button">חזור</a>
-    <div class="scrollable-container">
-        <div class="grid">
-            <!-- Page 1: 5 Cards -->
-            <div class="card">
-                <img src="frenchtoast.jpg" class="card-img-top" alt="Card 1">
-                <div class="card-body">
-                    <h3>French toast -- 45₪</h3>
-                    <p class="card-text">שתי פרוסת מלחם בריוש מטוגנות בחמאה צרפתית ומקורמלות, מוגשות עם קצפת, פירות טריים ורוטב קרמל מיוחד  </p>
-                </div>
-            </div>
-            <div class="card">
-                <img src="boreks.jpg" class="card-img-top" alt="Card 2">
-                <div class="card-body">
-                    <h3>בורקס השף -- 45₪</h3>
-                    <p class="card-text">בורקס גבינה אישי מיוחד שמכינים אצלינו בפטסירי מוגש עם שתי ביצים קשות, סחוג, טחינה, זיתים, ומלפפון חמוץ</p>
-                    
-                </div>
-            </div>
-            <div class="card">
-                <img src="karehargntinai.jpg" class="card-img-top" alt="Card 3">
-                <div class="card-body">
-                    <h3>כריך פרימיום ארגנטינאי -- 80₪</h3>
-                    <p class="card-text"> כריך קרואסון איכותי, צרוב עם שתי נקנקיות עוף ובקר ארגנטינאי פרימיום צרובות על הפלאנצ'ה. הכריך כולל מיקס של גבינות צ'דר וגאודה, בצל מטוגן, עגבניה וחסה. </p>
-                    <p class="card-text"> רוטב : מוגש עם רוטב בית מיוחד</p>
-                    <p class="card-text">סלט לבחירה : סלט קצוץ / סלט פתוש</p>
-                </div>
-            </div>
-            <div class="card">
-                <img src="karehpremuim2.jpg" class="card-img-top" alt="Card 3">
-                <div class="card-body">
-                    <h3>כריך פרימיום -- 75₪</h3>
-                    <p class="card-text">.כריך קרואסון איכותי, צרוב עם פרוסות כתף בקר  על הפלאנצ'ה. הכריך כולל מיקס של גבינות צ'דר וגאודה, בצל מטוגן, עגבניה וחסה </p>
-                    <p class="card-text"> רוטב : מוגש עם רוטב בית מיוחד</p>
-                    <p class="card-text">סלט לבחירה : סלט קצוץ / סלט פתוש</p>
-                </div>
-            </div>
-            
-            <div class="card">
-                <img src="karehpastrama.jpg" class="card-img-top" alt="Card 4">
-                <div class="card-body">
-                    <h3>כריך פסטרמה  --   60₪</h3>
-                    <p class="card-text">כריך קרואסון איכותי עם פסטרמה,חסה,עגבניה ורוטב לבחירה</p>
-                    <p class="card-text">פסטרמה לבחירה : פסטרמה של פעם / פסטרמה ברבקיו</p>
-                    <p class="card-text">רוטב לבחירה : איולי שום / אלף האיים / מיוניז / מיונז חריף / ברבקיו</p>
-                    <p class="card-text">סלט לבחירה, ללא עלות  : סלט קצוץ / סלט פתוש</p>
-                </div>
-            </div>
-            <div class="card">
-                <img src="karehrospeph.jpg" class="card-img-top" alt="Card 5">
-                <div class="card-body">
-                    <h3>כריך רוסביף -- 70₪</h3>
-                    <p class="card-text">כריך קרואסון איכותי עם כתף בקר עסיסי עם חסה, עגבניה ורוטב לבחירה</p>
-                    <p class="card-text">רוטב לבחירה : איולי שום / אלף האיים / מיוניז / מיונז חריף / ברבקיו</p>
-                    <p class="card-text">סלט לבחירה, ללא עלות  : סלט קצוץ / סלט פתוש</p>
-
-                </div>
-            </div>
-            <div class="card">               
-                <img src="karehpastrama.jpg" class="card-img-top" alt="Card 6">
-                <div class="card-body">
-                    <h3>כריך קורנדביף -- 70₪</h3>
-                    <p class="card-text">כריך קרואסון איכותי עם פרוסות חזה בקר איכותיים עם חסה,עגבניה ורוטב לבחירה</p>
-                    <p class="card-text">רוטב לבחירה : איולי שום / אלף האיים / מיוניז / מיונז חריף / ברבקיו</p>
-                    <p class="card-text">סלט לבחירה, ללא עלות  : סלט קצוץ / סלט פתוש</p>
-                </div>
-            </div>
-            <div class="card">
-                <img src="karehabokado.jpg" class="card-img-top" alt="Card 7">
-                <div class="card-body">
-                    <h3>כריך אבוקדו -- 40₪</h3>
-                    <p class="card-text">כריך קרואסון איכותי עם גבינת שמנת, בצל ירוק, פרוסות אבוקדו פלפל שחור גרוס,נגיעות של מיץ לימון,חסה ועגבנייה</p>
-                    <p class="card-text">סלט לבחירה, ללא עלות  : סלט קצוץ / סלט פתוש</p>
-                </div>
-            </div>
-           
-            
-            <!-- Page 2: 6 Cards -->
-            <div class="card">
-                <img src="karehsolomon.jpg" class="card-img-top" alt="Card 8">
-                <div class="card-body">
-                    <h3>כריך סלמון מעושן - 70₪</h3>
-                    <p class="card-text">כריך קרואסון איכותי עם גבינת שמנת, בצל ירוק, סלמון מעושן ,חסה, פלפל שחור ונגיעות מיץ לימון</p>
-                    <p class="card-text">סלט לבחירה, ללא עלות  : סלט קצוץ / סלט פתוש</p>
-                </div>
-            </div>
-            <div class="card">
-                <img src="karehkafreze.jpg" class="card-img-top" alt="Card 9">
-                <div class="card-body">
-                    <h3>כריך קפריזה -- 60₪</h3>
-                    <p class="card-text">כריך קרואסון איכותי עם גבינת שמנת, פיסטו בהכנה ביתית, פרוסות מוצרלה, חסה, עגבניה וחומץ בלסמי מצומצם</p>
-                    <p class="card-text">סלט לבחירה, ללא עלות  : סלט קצוץ / סלט פתוש</p>
-                </div>
-            </div>
-            <div class="card">
-                <img src="karehegg.jpg" class="card-img-top" alt="Card 10">
-                <div class="card-body">
-                    <h3>כריך חביתה -- 50₪</h3>
-                    <p class="card-text">כריך קרואסון איכותי עם גבינת שמנת, חביתה מתובלת, חסה, עגבניה ומלפפון</p>
-                    <p class="card-text">סלט לבחירה, ללא עלות  : סלט קצוץ / סלט פתוש</p>
-                </div>
-            </div>
-            <div class="card">
-                <img src="karehantebaste.jpg" class="card-img-top" alt="Card 11">
-                <div class="card-body">
-                    <h3>כריך אנטיפאסטי -- 40₪</h3>
-                    <p class="card-text">כריך קרואסון איכותי במילוי סלט חצילים, גמבה ובצל צלויים ברוטב מהמם, חסה, וביצה קשה</p>
-                    <p class="card-text">סלט לבחירה, ללא עלות  : סלט קצוץ / סלט פתוש</p>
-                </div>
-            </div>
-            <div class="card">
-                <img src="karehtona.jpg" class="card-img-top" alt="Card 12">
-                <div class="card-body">
-                    <h3>כריך טונה -- 70₪</h3>
-                    <p class="card-text">כריך קרואסון איכותי עם סלט טונה מעניין במיוחד (מתקון של אבא) חסה ועגבניה</p>
-                    <p class="card-text">סלט לבחירה, ללא עלות  : סלט קצוץ / סלט פתוש</p>
-                </div>
-            </div>
-            
-            
-            
-            
-        </div>
-    </div>
+<body class="food">
+<header class="bar"><a class="back" href="index.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>חזור</a><a class="logo" href="index.html" aria-label="Thaer Marzok Pâtisserie, לתפריט הראשי"></a></header>
+<main><h1 class="mega">ארוחת בוקר</h1><nav class="tabs" aria-label="קטגוריות"><a href="#oven">מתוק ומלוח</a><a href="#meat">כריכי בשר</a><a href="#fresh">דגים, גבינות וירק</a></nav><section class="sec" id="oven" data-c="raspberry" aria-labelledby="oven-t"><h2 id="oven-t">מתוק ומלוח</h2><div class="dishes"><article class="dish" id="toast">
+<button type="button" class="pic" aria-label="הגדילו את French toast"><img loading="lazy" src="img/toast.webp" width="891" height="683" alt=""></button>
+<div class="txt"><h3 lang="en" dir="ltr">French toast</h3><p class="price">45<small>₪</small></p><p class="d">שתי פרוסות לחם בריוש מטוגנות בחמאה צרפתית ומקורמלות, מוגשות עם קצפת, פירות טריים ורוטב קרמל מיוחד</p></div></article><article class="dish" id="borekas">
+<button type="button" class="pic" aria-label="הגדילו את בורקס השף"><img loading="lazy" src="img/borekas.webp" width="751" height="388" alt=""></button>
+<div class="txt"><h3>בורקס השף</h3><p class="price">45<small>₪</small></p><p class="d">בורקס גבינה אישי מיוחד שמכינים אצלנו בפטיסרי, מוגש עם שתי ביצים קשות, סחוג, טחינה, זיתים ומלפפון חמוץ</p></div></article></div></section><section class="sec" id="meat" data-c="saffron" aria-labelledby="meat-t"><h2 id="meat-t">כריכי בשר</h2><div class="dishes"><article class="dish" id="argentinian">
+<button type="button" class="pic" aria-label="הגדילו את פרימיום ארגנטינאי"><img loading="lazy" src="img/argentinian.webp" width="833" height="575" alt=""></button>
+<div class="txt"><h3>פרימיום ארגנטינאי</h3><p class="price">80<small>₪</small></p><p class="d">כריך קרואסון עם שתי נקניקיות עוף ובקר ארגנטינאי פרימיום צרובות על הפלאנצ&#x27;ה, מיקס צ&#x27;דר וגאודה, בצל מטוגן, עגבנייה וחסה</p><dl><div><dt>רוטב</dt><dd>רוטב בית מיוחד</dd></div><div><dt>סלט לבחירה</dt><dd>סלט קצוץ או סלט פתוש</dd></div></dl></div></article><article class="dish" id="premium">
+<button type="button" class="pic" aria-label="הגדילו את כריך פרימיום"><img loading="lazy" src="img/premium.webp" width="751" height="567" alt=""></button>
+<div class="txt"><h3>כריך פרימיום</h3><p class="price">75<small>₪</small></p><p class="d">כריך קרואסון עם פרוסות כתף בקר צרובות על הפלאנצ&#x27;ה, מיקס צ&#x27;דר וגאודה, בצל מטוגן, עגבנייה וחסה</p><dl><div><dt>רוטב</dt><dd>רוטב בית מיוחד</dd></div><div><dt>סלט לבחירה</dt><dd>סלט קצוץ או סלט פתוש</dd></div></dl></div></article><article class="dish" id="pastrama">
+<button type="button" class="pic" aria-label="הגדילו את כריך פסטרמה"><img loading="lazy" src="img/pastrama.webp" width="800" height="623" alt=""></button>
+<div class="txt"><h3>כריך פסטרמה</h3><p class="price">60<small>₪</small></p><p class="d">כריך קרואסון עם פסטרמה, חסה ועגבנייה</p><dl><div><dt>פסטרמה לבחירה</dt><dd>פסטרמה של פעם או פסטרמה ברבקיו</dd></div><div><dt>רוטב לבחירה</dt><dd>איולי שום, אלף האיים, מיונז, מיונז חריף או ברבקיו</dd></div><div><dt>סלט לבחירה, ללא עלות</dt><dd>סלט קצוץ או סלט פתוש</dd></div></dl></div></article><article class="dish" id="roastbeef">
+<button type="button" class="pic" aria-label="הגדילו את כריך רוסביף"><img loading="lazy" src="img/roastbeef.webp" width="666" height="517" alt=""></button>
+<div class="txt"><h3>כריך רוסביף</h3><p class="price">70<small>₪</small></p><p class="d">כריך קרואסון עם כתף בקר עסיסי, חסה ועגבנייה</p><dl><div><dt>רוטב לבחירה</dt><dd>איולי שום, אלף האיים, מיונז, מיונז חריף או ברבקיו</dd></div><div><dt>סלט לבחירה, ללא עלות</dt><dd>סלט קצוץ או סלט פתוש</dd></div></dl></div></article><article class="dish" id="cornedbeef">
+<button type="button" class="pic" aria-label="הגדילו את כריך קורנדביף"><img loading="lazy" src="img/cornedbeef.webp" width="720" height="561" alt=""></button>
+<div class="txt"><h3>כריך קורנדביף</h3><p class="price">70<small>₪</small></p><p class="d">כריך קרואסון עם פרוסות חזה בקר איכותיות, חסה ועגבנייה</p><dl><div><dt>רוטב לבחירה</dt><dd>איולי שום, אלף האיים, מיונז, מיונז חריף או ברבקיו</dd></div><div><dt>סלט לבחירה, ללא עלות</dt><dd>סלט קצוץ או סלט פתוש</dd></div></dl></div></article></div></section><section class="sec" id="fresh" data-c="mint" aria-labelledby="fresh-t"><h2 id="fresh-t">דגים, גבינות וירק</h2><div class="dishes"><article class="dish" id="avocado">
+<button type="button" class="pic" aria-label="הגדילו את כריך אבוקדו"><img loading="lazy" src="img/avocado.webp" width="815" height="648" alt=""></button>
+<div class="txt"><h3>כריך אבוקדו</h3><p class="price">40<small>₪</small></p><p class="d">כריך קרואסון עם גבינת שמנת, בצל ירוק, פרוסות אבוקדו, פלפל שחור גרוס, נגיעות מיץ לימון, חסה ועגבנייה</p><dl><div><dt>סלט לבחירה, ללא עלות</dt><dd>סלט קצוץ או סלט פתוש</dd></div></dl></div></article><article class="dish" id="salmon">
+<button type="button" class="pic" aria-label="הגדילו את כריך סלמון מעושן"><img loading="lazy" src="img/salmon.webp" width="714" height="560" alt=""></button>
+<div class="txt"><h3>כריך סלמון מעושן</h3><p class="price">70<small>₪</small></p><p class="d">כריך קרואסון עם גבינת שמנת, בצל ירוק, סלמון מעושן, חסה, פלפל שחור ונגיעות מיץ לימון</p><dl><div><dt>סלט לבחירה, ללא עלות</dt><dd>סלט קצוץ או סלט פתוש</dd></div></dl></div></article><article class="dish" id="caprese">
+<button type="button" class="pic" aria-label="הגדילו את כריך קפרזה"><img loading="lazy" src="img/caprese.webp" width="729" height="515" alt=""></button>
+<div class="txt"><h3>כריך קפרזה</h3><p class="price">60<small>₪</small></p><p class="d">כריך קרואסון עם גבינת שמנת, פיסטו בהכנה ביתית, פרוסות מוצרלה, חסה, עגבנייה וחומץ בלסמי מצומצם</p><dl><div><dt>סלט לבחירה, ללא עלות</dt><dd>סלט קצוץ או סלט פתוש</dd></div></dl></div></article><article class="dish" id="egg">
+<button type="button" class="pic" aria-label="הגדילו את כריך חביתה"><img loading="lazy" src="img/egg.webp" width="772" height="585" alt=""></button>
+<div class="txt"><h3>כריך חביתה</h3><p class="price">50<small>₪</small></p><p class="d">כריך קרואסון עם גבינת שמנת, חביתה מתובלת, חסה, עגבנייה ומלפפון</p><dl><div><dt>סלט לבחירה, ללא עלות</dt><dd>סלט קצוץ או סלט פתוש</dd></div></dl></div></article><article class="dish" id="antipasti">
+<button type="button" class="pic" aria-label="הגדילו את כריך אנטיפסטי"><img loading="lazy" src="img/antipasti.webp" width="824" height="639" alt=""></button>
+<div class="txt"><h3>כריך אנטיפסטי</h3><p class="price">40<small>₪</small></p><p class="d">כריך קרואסון במילוי סלט חצילים, גמבה ובצל צלויים ברוטב מהמם, חסה וביצה קשה</p><dl><div><dt>סלט לבחירה, ללא עלות</dt><dd>סלט קצוץ או סלט פתוש</dd></div></dl></div></article><article class="dish" id="tuna">
+<button type="button" class="pic" aria-label="הגדילו את כריך טונה"><img loading="lazy" src="img/tuna.webp" width="771" height="545" alt=""></button>
+<div class="txt"><h3>כריך טונה</h3><p class="price">70<small>₪</small></p><p class="d">כריך קרואסון עם סלט טונה מעניין במיוחד (מתכון של אבא), חסה ועגבנייה</p><dl><div><dt>סלט לבחירה, ללא עלות</dt><dd>סלט קצוץ או סלט פתוש</dd></div></dl></div></article></div></section></main><nav class="more" aria-label="עוד בתפריט"><a class="cobalt" href="page3.html">משקה חם</a><a class="mint" href="page4.html">משקה קר</a></nav>
+<dialog class="sheet" id="sheet" aria-labelledby="sheet-t"><button type="button" class="x" aria-label="סגרו"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button><img alt=""><div class="body"></div></dialog>
+<script src="script.js"></script>
 </body>
 </html>
